@@ -2566,6 +2566,36 @@ window.BENCHMARK_DATA = {
             "extra": "azure_vmsize: Standard_D4ads_v6\ncpu_model: AMD EPYC 9V74 80-Core Processor\ncpu_cores: 4\ncpu_bogomips: 5192.25"
           }
         ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "divVerent@gmail.com",
+            "name": "Rudolf Polzer",
+            "username": "divVerent"
+          },
+          "committer": {
+            "email": "divVerent@gmail.com",
+            "name": "Rudolf Polzer",
+            "username": "divVerent"
+          },
+          "distinct": true,
+          "id": "062d82bf55eb94ef3930e4994efa0b0b383e8564",
+          "message": "Update packages.",
+          "timestamp": "2026-11-30T17:24:49+01:00",
+          "tree_id": "e8f1ae58429bd55e721908134fcadb4e48394b75",
+          "url": "https://github.com/divVerent/aaaaxy/commit/062d82bf55eb94ef3930e4994efa0b0b383e8564"
+        },
+        "date": 1796056149830,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "100% linux-amd64",
+            "value": 173.525926504,
+            "unit": "Seconds",
+            "extra": "azure_vmsize: \ncpu_model: Intel(R) Xeon(R) 6975P-C\ncpu_cores: 4\ncpu_bogomips: 5400.00"
+          }
+        ]
       }
     ],
     "Any% linux-amd64-current": [
