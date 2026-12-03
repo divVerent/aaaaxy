@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796234149263,
+  "lastUpdate": 1796306558490,
   "repoUrl": "https://github.com/divVerent/aaaaxy",
   "entries": {
     "100% linux-amd64": [
@@ -2588,34 +2588,6 @@ window.BENCHMARK_DATA = {
           "timestamp": "2026-09-16T18:41:52Z",
           "url": "https://github.com/divVerent/aaaaxy/commit/0d8b10ecf2a32bd69e8d89d09b70338ed7d421d4"
         },
-        "date": 1789916542640,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Any% linux-amd64-current",
-            "value": 75.631259653,
-            "unit": "Seconds",
-            "extra": "azure_vmsize: Standard_D4ads_v5\ncpu_model: AMD EPYC 7763 64-Core Processor\ncpu_cores: 4\ncpu_bogomips: 4890.85"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "name": "Rudolf Polzer",
-            "username": "divVerent",
-            "email": "rpolzer@google.com"
-          },
-          "committer": {
-            "name": "Rudolf Polzer",
-            "username": "divVerent",
-            "email": "rpolzer@google.com"
-          },
-          "id": "0d8b10ecf2a32bd69e8d89d09b70338ed7d421d4",
-          "message": "Fix deprecations in Ebitengine 2.10.",
-          "timestamp": "2026-09-16T18:41:52Z",
-          "url": "https://github.com/divVerent/aaaaxy/commit/0d8b10ecf2a32bd69e8d89d09b70338ed7d421d4"
-        },
         "date": 1790011247116,
         "tool": "customSmallerIsBetter",
         "benches": [
@@ -5130,6 +5102,34 @@ window.BENCHMARK_DATA = {
             "value": 43.505027142,
             "unit": "Seconds",
             "extra": "azure_vmsize: Standard_D4ads_v7\ncpu_model: AMD EPYC 9V45 96-Core Processor\ncpu_cores: 4\ncpu_bogomips: 5192.24"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Rudolf Polzer",
+            "username": "divVerent",
+            "email": "divVerent@gmail.com"
+          },
+          "committer": {
+            "name": "Rudolf Polzer",
+            "username": "divVerent",
+            "email": "divVerent@gmail.com"
+          },
+          "id": "062d82bf55eb94ef3930e4994efa0b0b383e8564",
+          "message": "Update packages.",
+          "timestamp": "2026-11-30T16:24:49Z",
+          "url": "https://github.com/divVerent/aaaaxy/commit/062d82bf55eb94ef3930e4994efa0b0b383e8564"
+        },
+        "date": 1796306551789,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Any% linux-amd64-current",
+            "value": 79.474061533,
+            "unit": "Seconds",
+            "extra": "azure_vmsize: Standard_D4ads_v5\ncpu_model: AMD EPYC 7763 64-Core Processor\ncpu_cores: 4\ncpu_bogomips: 4890.86"
           }
         ]
       }
