@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796442917227,
+  "lastUpdate": 1796452122940,
   "repoUrl": "https://github.com/divVerent/aaaaxy",
   "entries": {
     "100% linux-amd64": [
@@ -5148,34 +5148,6 @@ window.BENCHMARK_DATA = {
           "timestamp": "2026-09-24T07:33:35Z",
           "url": "https://github.com/divVerent/aaaaxy/commit/b7c715f6dac9342797227d5910ae782e93b3926b"
         },
-        "date": 1790384373334,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Any% linux-amd64",
-            "value": 62.867104177,
-            "unit": "Seconds",
-            "extra": "azure_vmsize: Standard_D4ads_v6\ncpu_model: AMD EPYC 9V74 80-Core Processor\ncpu_cores: 4\ncpu_bogomips: 5192.27"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "name": "Rudolf Polzer",
-            "username": "divVerent",
-            "email": "divVerent@gmail.com"
-          },
-          "committer": {
-            "name": "Rudolf Polzer",
-            "username": "divVerent",
-            "email": "divVerent@gmail.com"
-          },
-          "id": "b7c715f6dac9342797227d5910ae782e93b3926b",
-          "message": "Bump Go version on GitHub Actions.",
-          "timestamp": "2026-09-24T07:33:35Z",
-          "url": "https://github.com/divVerent/aaaaxy/commit/b7c715f6dac9342797227d5910ae782e93b3926b"
-        },
         "date": 1790470802032,
         "tool": "customSmallerIsBetter",
         "benches": [
@@ -7688,37 +7660,39 @@ window.BENCHMARK_DATA = {
             "extra": "azure_vmsize: Standard_D4ads_v6\ncpu_model: AMD EPYC 9V74 80-Core Processor\ncpu_cores: 4\ncpu_bogomips: 5192.28"
           }
         ]
-      }
-    ],
-    "Any% windows-amd64": [
+      },
       {
         "commit": {
           "author": {
-            "name": "Rudolf Polzer",
-            "username": "divVerent",
-            "email": "divVerent@gmail.com"
+            "email": "43880903+transifex-integration[bot]@users.noreply.github.com",
+            "name": "transifex-integration[bot]",
+            "username": "transifex-integration[bot]"
           },
           "committer": {
-            "name": "Rudolf Polzer",
-            "username": "divVerent",
-            "email": "divVerent@gmail.com"
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
           },
-          "id": "b7c715f6dac9342797227d5910ae782e93b3926b",
-          "message": "Bump Go version on GitHub Actions.",
-          "timestamp": "2026-09-24T07:33:35Z",
-          "url": "https://github.com/divVerent/aaaaxy/commit/b7c715f6dac9342797227d5910ae782e93b3926b"
+          "distinct": true,
+          "id": "a83cc3278512e9ac1d4a4bac95773be006cec0e7",
+          "message": "Updates for file assets/locales/level.pot in ja (#760)\n\n* Translate assets/locales/level.pot in ja\n\n100% reviewed source file: 'assets/locales/level.pot'\non 'ja'.\n\n* Translate assets/locales/level.pot in ja\n\n100% reviewed source file: 'assets/locales/level.pot'\non 'ja'.\n\n* Translate assets/locales/level.pot in ja\n\n100% reviewed source file: 'assets/locales/level.pot'\non 'ja'.\n\n---------\n\nCo-authored-by: transifex-integration[bot] <43880903+transifex-integration[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-05T06:25:57Z",
+          "tree_id": "0de2bac1f05c3c568ebfafb99159104c83e225e6",
+          "url": "https://github.com/divVerent/aaaaxy/commit/a83cc3278512e9ac1d4a4bac95773be006cec0e7"
         },
-        "date": 1790558243588,
+        "date": 1796452117197,
         "tool": "customSmallerIsBetter",
         "benches": [
           {
-            "name": "Any% windows-amd64",
-            "value": 96.438864,
+            "name": "Any% linux-amd64",
+            "value": 72.162612479,
             "unit": "Seconds",
-            "extra": "azure_vmsize: Standard_D4ds_v6\ncpu_model: INTEL(R) XEON(R) PLATINUM 8573C\ncpu_cores: 4\ncpu_bogomips: 2300"
+            "extra": "azure_vmsize: Standard_D4ads_v5\ncpu_model: AMD EPYC 7763 64-Core Processor\ncpu_cores: 4\ncpu_bogomips: 4890.86"
           }
         ]
-      },
+      }
+    ],
+    "Any% windows-amd64": [
       {
         "commit": {
           "author": {
@@ -10252,37 +10226,39 @@ window.BENCHMARK_DATA = {
             "extra": "azure_vmsize: Standard_D4ads_v5\ncpu_model: AMD EPYC 7763 64-Core Processor\ncpu_cores: 4\ncpu_bogomips: 2445"
           }
         ]
-      }
-    ],
-    "Any% windows-386": [
+      },
       {
         "commit": {
           "author": {
-            "name": "Rudolf Polzer",
-            "username": "divVerent",
-            "email": "divVerent@gmail.com"
+            "email": "43880903+transifex-integration[bot]@users.noreply.github.com",
+            "name": "transifex-integration[bot]",
+            "username": "transifex-integration[bot]"
           },
           "committer": {
-            "name": "Rudolf Polzer",
-            "username": "divVerent",
-            "email": "divVerent@gmail.com"
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
           },
-          "id": "b7c715f6dac9342797227d5910ae782e93b3926b",
-          "message": "Bump Go version on GitHub Actions.",
-          "timestamp": "2026-09-24T07:33:35Z",
-          "url": "https://github.com/divVerent/aaaaxy/commit/b7c715f6dac9342797227d5910ae782e93b3926b"
+          "distinct": true,
+          "id": "a83cc3278512e9ac1d4a4bac95773be006cec0e7",
+          "message": "Updates for file assets/locales/level.pot in ja (#760)\n\n* Translate assets/locales/level.pot in ja\n\n100% reviewed source file: 'assets/locales/level.pot'\non 'ja'.\n\n* Translate assets/locales/level.pot in ja\n\n100% reviewed source file: 'assets/locales/level.pot'\non 'ja'.\n\n* Translate assets/locales/level.pot in ja\n\n100% reviewed source file: 'assets/locales/level.pot'\non 'ja'.\n\n---------\n\nCo-authored-by: transifex-integration[bot] <43880903+transifex-integration[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-05T06:25:57Z",
+          "tree_id": "0de2bac1f05c3c568ebfafb99159104c83e225e6",
+          "url": "https://github.com/divVerent/aaaaxy/commit/a83cc3278512e9ac1d4a4bac95773be006cec0e7"
         },
-        "date": 1790558206992,
+        "date": 1796452179541,
         "tool": "customSmallerIsBetter",
         "benches": [
           {
-            "name": "Any% windows-386",
-            "value": 96.3965058,
+            "name": "Any% windows-amd64",
+            "value": 97.7651697,
             "unit": "Seconds",
-            "extra": "azure_vmsize: Standard_D4ads_v7\ncpu_model: AMD EPYC 9V45 96-Core Processor\ncpu_cores: 4\ncpu_bogomips: 2596"
+            "extra": "azure_vmsize: Standard_D4ads_v5\ncpu_model: AMD EPYC 7763 64-Core Processor\ncpu_cores: 4\ncpu_bogomips: 2445"
           }
         ]
-      },
+      }
+    ],
+    "Any% windows-386": [
       {
         "commit": {
           "author": {
@@ -12812,6 +12788,36 @@ window.BENCHMARK_DATA = {
           {
             "name": "Any% windows-386",
             "value": 109.1933925,
+            "unit": "Seconds",
+            "extra": "azure_vmsize: Standard_D4ads_v5\ncpu_model: AMD EPYC 7763 64-Core Processor\ncpu_cores: 4\ncpu_bogomips: 2445"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "43880903+transifex-integration[bot]@users.noreply.github.com",
+            "name": "transifex-integration[bot]",
+            "username": "transifex-integration[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "a83cc3278512e9ac1d4a4bac95773be006cec0e7",
+          "message": "Updates for file assets/locales/level.pot in ja (#760)\n\n* Translate assets/locales/level.pot in ja\n\n100% reviewed source file: 'assets/locales/level.pot'\non 'ja'.\n\n* Translate assets/locales/level.pot in ja\n\n100% reviewed source file: 'assets/locales/level.pot'\non 'ja'.\n\n* Translate assets/locales/level.pot in ja\n\n100% reviewed source file: 'assets/locales/level.pot'\non 'ja'.\n\n---------\n\nCo-authored-by: transifex-integration[bot] <43880903+transifex-integration[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-05T06:25:57Z",
+          "tree_id": "0de2bac1f05c3c568ebfafb99159104c83e225e6",
+          "url": "https://github.com/divVerent/aaaaxy/commit/a83cc3278512e9ac1d4a4bac95773be006cec0e7"
+        },
+        "date": 1796452186260,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Any% windows-386",
+            "value": 102.1376684,
             "unit": "Seconds",
             "extra": "azure_vmsize: Standard_D4ads_v5\ncpu_model: AMD EPYC 7763 64-Core Processor\ncpu_cores: 4\ncpu_bogomips: 2445"
           }
