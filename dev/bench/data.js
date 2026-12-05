@@ -2564,6 +2564,36 @@ window.BENCHMARK_DATA = {
             "extra": "azure_vmsize: Standard_D4ads_v7\ncpu_model: AMD EPYC 9V45 96-Core Processor\ncpu_cores: 4\ncpu_bogomips: 5192.24"
           }
         ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "43880903+transifex-integration[bot]@users.noreply.github.com",
+            "name": "transifex-integration[bot]",
+            "username": "transifex-integration[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "a83cc3278512e9ac1d4a4bac95773be006cec0e7",
+          "message": "Updates for file assets/locales/level.pot in ja (#760)\n\n* Translate assets/locales/level.pot in ja\n\n100% reviewed source file: 'assets/locales/level.pot'\non 'ja'.\n\n* Translate assets/locales/level.pot in ja\n\n100% reviewed source file: 'assets/locales/level.pot'\non 'ja'.\n\n* Translate assets/locales/level.pot in ja\n\n100% reviewed source file: 'assets/locales/level.pot'\non 'ja'.\n\n---------\n\nCo-authored-by: transifex-integration[bot] <43880903+transifex-integration[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-05T06:25:57Z",
+          "tree_id": "0de2bac1f05c3c568ebfafb99159104c83e225e6",
+          "url": "https://github.com/divVerent/aaaaxy/commit/a83cc3278512e9ac1d4a4bac95773be006cec0e7"
+        },
+        "date": 1796452190853,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "100% linux-amd64",
+            "value": 165.119884746,
+            "unit": "Seconds",
+            "extra": "azure_vmsize: \ncpu_model: Intel(R) Xeon(R) 6975P-C\ncpu_cores: 4\ncpu_bogomips: 5400.00"
+          }
+        ]
       }
     ],
     "Any% linux-amd64-current": [
