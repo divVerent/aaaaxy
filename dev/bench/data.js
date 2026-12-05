@@ -2588,34 +2588,6 @@ window.BENCHMARK_DATA = {
           "timestamp": "2026-09-16T18:41:52Z",
           "url": "https://github.com/divVerent/aaaaxy/commit/0d8b10ecf2a32bd69e8d89d09b70338ed7d421d4"
         },
-        "date": 1790092395558,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Any% linux-amd64-current",
-            "value": 75.44048875,
-            "unit": "Seconds",
-            "extra": "azure_vmsize: Standard_D4ads_v5\ncpu_model: AMD EPYC 7763 64-Core Processor\ncpu_cores: 4\ncpu_bogomips: 4890.85"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "name": "Rudolf Polzer",
-            "username": "divVerent",
-            "email": "rpolzer@google.com"
-          },
-          "committer": {
-            "name": "Rudolf Polzer",
-            "username": "divVerent",
-            "email": "rpolzer@google.com"
-          },
-          "id": "0d8b10ecf2a32bd69e8d89d09b70338ed7d421d4",
-          "message": "Fix deprecations in Ebitengine 2.10.",
-          "timestamp": "2026-09-16T18:41:52Z",
-          "url": "https://github.com/divVerent/aaaaxy/commit/0d8b10ecf2a32bd69e8d89d09b70338ed7d421d4"
-        },
         "date": 1790178252628,
         "tool": "customSmallerIsBetter",
         "benches": [
@@ -5128,6 +5100,36 @@ window.BENCHMARK_DATA = {
           {
             "name": "Any% linux-amd64-current",
             "value": 52.091374722,
+            "unit": "Seconds",
+            "extra": "azure_vmsize: Standard_D4ads_v7\ncpu_model: AMD EPYC 9V45 96-Core Processor\ncpu_cores: 4\ncpu_bogomips: 5192.24"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "43880903+transifex-integration[bot]@users.noreply.github.com",
+            "name": "transifex-integration[bot]",
+            "username": "transifex-integration[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "a83cc3278512e9ac1d4a4bac95773be006cec0e7",
+          "message": "Updates for file assets/locales/level.pot in ja (#760)\n\n* Translate assets/locales/level.pot in ja\n\n100% reviewed source file: 'assets/locales/level.pot'\non 'ja'.\n\n* Translate assets/locales/level.pot in ja\n\n100% reviewed source file: 'assets/locales/level.pot'\non 'ja'.\n\n* Translate assets/locales/level.pot in ja\n\n100% reviewed source file: 'assets/locales/level.pot'\non 'ja'.\n\n---------\n\nCo-authored-by: transifex-integration[bot] <43880903+transifex-integration[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-05T06:25:57Z",
+          "tree_id": "0de2bac1f05c3c568ebfafb99159104c83e225e6",
+          "url": "https://github.com/divVerent/aaaaxy/commit/a83cc3278512e9ac1d4a4bac95773be006cec0e7"
+        },
+        "date": 1796452284082,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Any% linux-amd64-current",
+            "value": 44.243938634,
             "unit": "Seconds",
             "extra": "azure_vmsize: Standard_D4ads_v7\ncpu_model: AMD EPYC 9V45 96-Core Processor\ncpu_cores: 4\ncpu_bogomips: 5192.24"
           }
