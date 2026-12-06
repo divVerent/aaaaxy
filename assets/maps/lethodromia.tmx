@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<map version="1.8" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="1024" height="1024" tilewidth="16" tileheight="16" infinite="0" nextlayerid="3" nextobjectid="5250">
+<map version="1.8" tiledversion="1.12.2" orientation="orthogonal" renderorder="right-down" width="1024" height="1024" tilewidth="16" tileheight="16" infinite="0" nextlayerid="3" nextobjectid="5253">
  <properties>
   <property name="checkpoint_locations_hash" value="9422104216713159189"/>
   <property name="save_game_version" type="int" value="1"/>
@@ -7977,5 +7977,7 @@
     <property name="switchable" type="bool" value="true"/>
    </properties>
   </object>
+  <object id="5251" gid="309" x="10256" y="9568" width="16" height="16"/>
+  <object id="5252" gid="308" x="10320" y="9568" width="16" height="16"/>
  </objectgroup>
 </map>
