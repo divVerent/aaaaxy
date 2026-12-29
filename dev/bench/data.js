@@ -1,38 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798572194815,
+  "lastUpdate": 1798575688667,
   "repoUrl": "https://github.com/divVerent/aaaaxy",
   "entries": {
     "100% linux-amd64": [
-      {
-        "commit": {
-          "author": {
-            "email": "rpolzer@google.com",
-            "name": "Rudolf Polzer",
-            "username": "divVerent"
-          },
-          "committer": {
-            "email": "rpolzer@google.com",
-            "name": "Rudolf Polzer",
-            "username": "divVerent"
-          },
-          "distinct": true,
-          "id": "c15f0dec24c780a968a5e961db8fa9e2a50b69e9",
-          "message": "Fix Snap building with core26.",
-          "timestamp": "2026-10-16T12:50:30+02:00",
-          "tree_id": "1c8811b94fe5df674eea45a8ff8b3a06b8297139",
-          "url": "https://github.com/divVerent/aaaaxy/commit/c15f0dec24c780a968a5e961db8fa9e2a50b69e9"
-        },
-        "date": 1792148015269,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "100% linux-amd64",
-            "value": 131.943165581,
-            "unit": "Seconds",
-            "extra": "azure_vmsize: Standard_D4ads_v7\ncpu_model: AMD EPYC 9V45 96-Core Processor\ncpu_cores: 4\ncpu_bogomips: 5192.24"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -2554,6 +2524,34 @@ window.BENCHMARK_DATA = {
             "value": 183.66968623,
             "unit": "Seconds",
             "extra": "azure_vmsize: Standard_D4ads_v6\ncpu_model: AMD EPYC 9V74 80-Core Processor\ncpu_cores: 4\ncpu_bogomips: 5192.28"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Rudolf Polzer",
+            "username": "divVerent",
+            "email": "rpolzer@google.com"
+          },
+          "committer": {
+            "name": "Rudolf Polzer",
+            "username": "divVerent",
+            "email": "rpolzer@google.com"
+          },
+          "id": "e097cfd7c57c95b6528ffe57ac192697e9b8e7f8",
+          "message": "Update pierrec/lz4.",
+          "timestamp": "2026-12-05T06:26:29Z",
+          "url": "https://github.com/divVerent/aaaaxy/commit/e097cfd7c57c95b6528ffe57ac192697e9b8e7f8"
+        },
+        "date": 1798575683521,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "100% linux-amd64",
+            "value": 224.593874186,
+            "unit": "Seconds",
+            "extra": "azure_vmsize: Standard_D4ads_v5\ncpu_model: AMD EPYC 7763 64-Core Processor\ncpu_cores: 4\ncpu_bogomips: 4890.85"
           }
         ]
       }
