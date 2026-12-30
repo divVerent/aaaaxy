@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798575688667,
+  "lastUpdate": 1798599945872,
   "repoUrl": "https://github.com/divVerent/aaaaxy",
   "entries": {
     "100% linux-amd64": [
@@ -5123,36 +5123,6 @@ window.BENCHMARK_DATA = {
             "name": "Rudolf Polzer",
             "username": "divVerent"
           },
-          "distinct": true,
-          "id": "88c7a979b1bef28a4c2a47e28f3b357bbdb2275c",
-          "message": "Bump Go version on github workflows. Oops.",
-          "timestamp": "2026-10-16T08:22:14+02:00",
-          "tree_id": "23125446d8728881ce9ebb007872ef5c371f5db8",
-          "url": "https://github.com/divVerent/aaaaxy/commit/88c7a979b1bef28a4c2a47e28f3b357bbdb2275c"
-        },
-        "date": 1792131926490,
-        "tool": "customSmallerIsBetter",
-        "benches": [
-          {
-            "name": "Any% linux-amd64",
-            "value": 58.685555941,
-            "unit": "Seconds",
-            "extra": "azure_vmsize: Standard_D4ads_v6\ncpu_model: AMD EPYC 9V74 80-Core Processor\ncpu_cores: 4\ncpu_bogomips: 5192.25"
-          }
-        ]
-      },
-      {
-        "commit": {
-          "author": {
-            "email": "rpolzer@google.com",
-            "name": "Rudolf Polzer",
-            "username": "divVerent"
-          },
-          "committer": {
-            "email": "rpolzer@google.com",
-            "name": "Rudolf Polzer",
-            "username": "divVerent"
-          },
           "distinct": false,
           "id": "90cfc2287a764bd1abc12b90705f121f7fc37811",
           "message": "Release v1.8.34\n\nChanges since v1.7.239:\n  - Engine: Add an option for the PICO-8 palette.\n  - Engine: Add the SWEETIE-16 palette by GrafxKid, used in TIC-80\n  - Engine: Update Go version and modules.\n  - Map: Ending is now slightly more trolly ;)\n  - Map: If the game has already been won, skip It Only Takes One.\n  - Map: Minor adjustments to Multi Party Authorization\n  - Map: Replay ticking_clock.ogg when backtracking (#735)",
@@ -7664,39 +7634,37 @@ window.BENCHMARK_DATA = {
             "extra": "azure_vmsize: Standard_D4ds_v5\ncpu_model: INTEL(R) XEON(R) PLATINUM 8573C\ncpu_cores: 4\ncpu_bogomips: 4600.00"
           }
         ]
-      }
-    ],
-    "Any% windows-amd64": [
+      },
       {
         "commit": {
           "author": {
-            "email": "rpolzer@google.com",
             "name": "Rudolf Polzer",
-            "username": "divVerent"
+            "username": "divVerent",
+            "email": "rpolzer@google.com"
           },
           "committer": {
-            "email": "rpolzer@google.com",
             "name": "Rudolf Polzer",
-            "username": "divVerent"
+            "username": "divVerent",
+            "email": "rpolzer@google.com"
           },
-          "distinct": true,
-          "id": "c15f0dec24c780a968a5e961db8fa9e2a50b69e9",
-          "message": "Fix Snap building with core26.",
-          "timestamp": "2026-10-16T12:50:30+02:00",
-          "tree_id": "1c8811b94fe5df674eea45a8ff8b3a06b8297139",
-          "url": "https://github.com/divVerent/aaaaxy/commit/c15f0dec24c780a968a5e961db8fa9e2a50b69e9"
+          "id": "e097cfd7c57c95b6528ffe57ac192697e9b8e7f8",
+          "message": "Update pierrec/lz4.",
+          "timestamp": "2026-12-05T06:26:29Z",
+          "url": "https://github.com/divVerent/aaaaxy/commit/e097cfd7c57c95b6528ffe57ac192697e9b8e7f8"
         },
-        "date": 1792148046302,
+        "date": 1798599941676,
         "tool": "customSmallerIsBetter",
         "benches": [
           {
-            "name": "Any% windows-amd64",
-            "value": 96.8080901,
+            "name": "Any% linux-amd64",
+            "value": 51.312468706,
             "unit": "Seconds",
-            "extra": "azure_vmsize: Standard_D4ads_v5\ncpu_model: AMD EPYC 7763 64-Core Processor\ncpu_cores: 4\ncpu_bogomips: 2445"
+            "extra": "azure_vmsize: Standard_D4ads_v7\ncpu_model: AMD EPYC 9V45 96-Core Processor\ncpu_cores: 4\ncpu_bogomips: 5192.24"
           }
         ]
-      },
+      }
+    ],
+    "Any% windows-amd64": [
       {
         "commit": {
           "author": {
@@ -10220,39 +10188,37 @@ window.BENCHMARK_DATA = {
             "extra": "azure_vmsize: Standard_D4ads_v6\ncpu_model: AMD EPYC 9V74 80-Core Processor\ncpu_cores: 4\ncpu_bogomips: 2596"
           }
         ]
-      }
-    ],
-    "Any% windows-386": [
+      },
       {
         "commit": {
           "author": {
-            "email": "rpolzer@google.com",
             "name": "Rudolf Polzer",
-            "username": "divVerent"
+            "username": "divVerent",
+            "email": "rpolzer@google.com"
           },
           "committer": {
-            "email": "rpolzer@google.com",
             "name": "Rudolf Polzer",
-            "username": "divVerent"
+            "username": "divVerent",
+            "email": "rpolzer@google.com"
           },
-          "distinct": true,
-          "id": "c15f0dec24c780a968a5e961db8fa9e2a50b69e9",
-          "message": "Fix Snap building with core26.",
-          "timestamp": "2026-10-16T12:50:30+02:00",
-          "tree_id": "1c8811b94fe5df674eea45a8ff8b3a06b8297139",
-          "url": "https://github.com/divVerent/aaaaxy/commit/c15f0dec24c780a968a5e961db8fa9e2a50b69e9"
+          "id": "e097cfd7c57c95b6528ffe57ac192697e9b8e7f8",
+          "message": "Update pierrec/lz4.",
+          "timestamp": "2026-12-05T06:26:29Z",
+          "url": "https://github.com/divVerent/aaaaxy/commit/e097cfd7c57c95b6528ffe57ac192697e9b8e7f8"
         },
-        "date": 1792148088714,
+        "date": 1798600025818,
         "tool": "customSmallerIsBetter",
         "benches": [
           {
-            "name": "Any% windows-386",
-            "value": 109.9792114,
+            "name": "Any% windows-amd64",
+            "value": 99.6368783,
             "unit": "Seconds",
-            "extra": "azure_vmsize: Standard_D4ads_v5\ncpu_model: AMD EPYC 7763 64-Core Processor\ncpu_cores: 4\ncpu_bogomips: 2445"
+            "extra": "azure_vmsize: Standard_D4ads_v6\ncpu_model: AMD EPYC 9V74 80-Core Processor\ncpu_cores: 4\ncpu_bogomips: 2596"
           }
         ]
-      },
+      }
+    ],
+    "Any% windows-386": [
       {
         "commit": {
           "author": {
@@ -12772,6 +12738,34 @@ window.BENCHMARK_DATA = {
           {
             "name": "Any% windows-386",
             "value": 99.1616091,
+            "unit": "Seconds",
+            "extra": "azure_vmsize: Standard_D4ads_v6\ncpu_model: AMD EPYC 9V74 80-Core Processor\ncpu_cores: 4\ncpu_bogomips: 2596"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Rudolf Polzer",
+            "username": "divVerent",
+            "email": "rpolzer@google.com"
+          },
+          "committer": {
+            "name": "Rudolf Polzer",
+            "username": "divVerent",
+            "email": "rpolzer@google.com"
+          },
+          "id": "e097cfd7c57c95b6528ffe57ac192697e9b8e7f8",
+          "message": "Update pierrec/lz4.",
+          "timestamp": "2026-12-05T06:26:29Z",
+          "url": "https://github.com/divVerent/aaaaxy/commit/e097cfd7c57c95b6528ffe57ac192697e9b8e7f8"
+        },
+        "date": 1798600046103,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "Any% windows-386",
+            "value": 100.3487675,
             "unit": "Seconds",
             "extra": "azure_vmsize: Standard_D4ads_v6\ncpu_model: AMD EPYC 9V74 80-Core Processor\ncpu_cores: 4\ncpu_bogomips: 2596"
           }
